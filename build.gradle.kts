@@ -20,6 +20,8 @@ repositories {
 
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-amqp")
+    implementation("tools.jackson.core:jackson-core:3.1.2")
+    implementation("tools.jackson.core:jackson-databind:3.1.2")
     compileOnly("org.projectlombok:lombok")
     annotationProcessor("org.projectlombok:lombok")
     testImplementation("org.springframework.boot:spring-boot-starter-amqp-test")

@@ -4,9 +4,11 @@ import com.om1cael.starpass_payment_api.dtos.PaymentResult;
 import com.om1cael.starpass_payment_api.models.PaymentRequest;
 import org.springframework.amqp.rabbit.annotation.RabbitListener;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
+import org.springframework.stereotype.Component;
 
 import java.util.Random;
 
+@Component
 public class PaymentConsumer {
     final RabbitTemplate rabbitTemplate;
 
